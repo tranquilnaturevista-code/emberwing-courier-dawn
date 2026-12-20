@@ -63,6 +63,16 @@ Open `game/index.html` in a desktop browser (or serve the folder, e.g.
   output directory and writes `dossier.json` via `vendor/makefun-game.ts`.
 - `screenshots/` — four real renders (`?demo=1&scene=cover|cockpit|rings|landing`).
 
+## Revision notes
+
+The renderer was refreshed after the first hand-in: the dusk palette deepens
+with altitude, islands carry a warm rim-light on their sunward shore, fishing
+boats trail a faint phosphor wake, and the mail plane gained rivet rows, a
+satchel emblem, exhaust puffs at high throttle and a sortie clock on the
+panel. The HUD tapes now show trend chevrons and the chart draws a dashed
+breadcrumb trail of the flight so far. Gameplay, controls and scoring are
+unchanged.
+
 ## License
 
 MIT — see `LICENSE`.
